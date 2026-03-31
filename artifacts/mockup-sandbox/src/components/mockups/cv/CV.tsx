@@ -34,25 +34,34 @@ export function CV() {
 
         {/* Header */}
         <header className="mb-8 pb-6 border-b-2 border-[#1a1a1a]">
-          <h1 className="text-4xl font-black tracking-tight text-[#1a1a1a] mb-1">
-            Amanuel Bekuma
-          </h1>
-          <p className="text-base font-semibold text-[#4a4a8a] mb-4 tracking-wide">
-            Full Stack Developer
-          </p>
-          <div className="flex flex-wrap gap-x-6 gap-y-1.5 text-xs text-[#555]">
-            <span className="flex items-center gap-1.5">
-              <Mail className="w-3.5 h-3.5 text-[#4a4a8a]" />
-              amanubekuma499@gmail.com
-            </span>
-            <span className="flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-[#4a4a8a]" />
-              Addis Ababa, Ethiopia
-            </span>
-            <span className="flex items-center gap-1.5">
-              <Github className="w-3.5 h-3.5 text-[#4a4a8a]" />
-              github.com/amanu477
-            </span>
+          <div className="flex items-start justify-between gap-6">
+            <div className="flex-1">
+              <h1 className="text-4xl font-black tracking-tight text-[#1a1a1a] mb-1">
+                Amanuel Bekuma
+              </h1>
+              <p className="text-base font-semibold text-[#4a4a8a] mb-4 tracking-wide">
+                Full Stack Developer
+              </p>
+              <div className="flex flex-wrap gap-x-6 gap-y-1.5 text-xs text-[#555]">
+                <span className="flex items-center gap-1.5">
+                  <Mail className="w-3.5 h-3.5 text-[#4a4a8a]" />
+                  amanubekuma499@gmail.com
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <MapPin className="w-3.5 h-3.5 text-[#4a4a8a]" />
+                  Addis Ababa, Ethiopia
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Github className="w-3.5 h-3.5 text-[#4a4a8a]" />
+                  github.com/amanu477
+                </span>
+              </div>
+            </div>
+            <img
+              src="/__mockup/images/profile.jpg"
+              alt="Amanuel Bekuma"
+              className="w-24 h-24 rounded-sm object-cover object-top border border-[#ddd] shrink-0"
+            />
           </div>
         </header>
 
