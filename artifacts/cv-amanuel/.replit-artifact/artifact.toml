@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/cv-amanuel/"
+title = "Amanuel Bekuma — CV"
+version = "1.0.0"
+id = "artifacts/cv-amanuel"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/cv-amanuel/" ]
+localPort = 21934
+
+[services.development]
+run = "pnpm --filter @workspace/cv-amanuel run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cv-amanuel", "run", "build" ]
+publicDir = "artifacts/cv-amanuel/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21934"
+BASE_PATH = "/cv-amanuel/"
